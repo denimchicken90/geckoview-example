@@ -1,2 +1,38 @@
+kotlin
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://mozilla.org") }
+    }
+}
+rootProject.name = "GeckoViewApp"
+include(":app")
+Use code with caution.
+Note: If your existing template uses settings.gradle (Groovy, without .kts at the end) instead of settings.gradle.kts, use this slightly different syntax so it doesn't cause a syntax error:
+groovy
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://mozilla.org" }
+    }
+}
+rootProject.name = "GeckoViewApp"
 include ':app'
-rootProject.name='Website'
